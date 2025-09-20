@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JR Construction</title>
+    <link href='//fonts.googleapis.com/css?family=Open+Sans:400italic,600italic,700italic,400,600,700' rel='stylesheet' type='text/css'>
+    <link href="https://fonts.googleapis.com/css2?family=Inter" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="grid.css">
+    <link rel="stylesheet" href="contactus.css">
+    <script src="scroll.js"></script>
+</head>
+<body>
+    <header id="home">
+        <nav class="navbar">
+            <div class="logo-div">
+                <img src="img/logo.png" alt="" class="logo">
+                <ul class="logo-text">
+                    <li style="font-weight: bold;">CONSTRUCTION</li>
+                    <li style="font-weight:100;">CONSULTANCY</li>
+                </ul>
+            </div>
+            <div>
+                <ul class="nav-tabs">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#ourservicesid">Services</a></li>
+                    <li><a href="#Contactusid">Contact us</a></li>
+                    <li><button class="button">Get in Touch</button></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div>
+    <background>
+        <img src="img/main_img.jpg" alt="" class="background-image">
+    </background>
+    <div class="main_txt">
+        <h1 class="main-heading">C<img src="img/name_img.png" alt="img" class="name_image">NSTRUCT YOUR <span style="color: #F7931E;">F</span>UTURE</h1>
+        <p class="sub-heading">FULLFILL YOUR DREAMS</p>
+        <p class="sub-heading-2">Expert guidance from planning to execution</p>
+        <button class="services-button"onclick="document.getElementById('ourservicesid').scrollIntoView({behavior:'smooth'})">Our Services</button>
+    </div>
+    </div>
+    <div class="info-txt">
+        <ul class="info-list">
+            <li>ISO Certified</li>
+            <li>15+ Years of Experience</li>
+            <li>500+ Successful Projects</li>
+        </ul>
+    </div>
+    <div class="first-page">
+        <img src="img/body-img.png" alt="img" class="body-img">
+        <div class="first-page-txt">
+            <h2>Who We Are</h2>
+            <p class="first-page-description"><span style="color: #F7931E;">JR - Janshi Ravindar</span> Construction Consultancy is a leading provider of project management , 
+                structural design and construction planning solutions with a team certified engineers and architects , 
+                we deliver quality and precision.</p>
+            <p class="first-page-description2"><span style="font-weight: bold;">Managing Director :  J.RAVINDRA</span><br>
+                [M.Tech (Structural & Construction Engineering)]<br>
+                Specialisation in Power Projects & Cement Projects
+            </p>   
+        </div> 
+    </div>
+    <div class="ourservices" id="ourservicesid">
+        <h1>Our Services</h1>
+        <p>We provide a range of construction consulting services.</p>
+        <div class="grid-container">
+    <section class="services">
+  <div class="service-card">
+    <img src="img/icons/City Buildings.png" alt="Design & Planning">
+    <h3>Design & Planning</h3>
+  </div>
+  <div class="service-card">
+    <img src="img/icons/Project Management.png" alt="Project Management">
+    <h3>Project Management</h3>
+  </div>
+  <div class="service-card">
+    <img src="img/icons/Architect.png" alt="Renovation & Remodeling">
+    <h3>Renovation & Remodeling</h3>
+  </div>
+  <div class="service-card">
+    <img src="img/icons/Estimate.png" alt="Cost Estimation">
+    <h3>Cost Estimation</h3>
+  </div>
+  <div class="service-card">
+    <img src="img/icons/Interior Design.png" alt="Interior Designing">
+    <h3>Interior Designing</h3>
+  </div>
+        </div>
+</section>
+    </div>   
+    <div class="Contactus" id="Contactusid">
+      <h1>Contact us</h1>
+      <p>Get in touch with us for more information.</p>  
+    </div>
+    <section class="contact-section">
+  <div class="contact-container">
+    
+    <!-- Left: Contact Info -->
+    <div class="contact-info">
+      <h1>Contact Information</h1>
+      <ul>
+        <li>
+          <img src="img/icons/Location.png" alt="location icon">
+            <span style="margin-left: 20px;"> SBH colony , hyd, Telangana</span>
+        </li>
+        <li>
+          <img src="img/icons/Phone.png" alt="phone icon">
+          <span style="margin-left: 20px;">+91 7416988907</span>
+        </li>
+        <li>
+          <img src="img/icons/Mail.png" alt="email icon">
+          <span style="margin-left: 20px;">harshavardhanteja@gmail.com</span>
+        </li>
+        <li>
+          <img src="img/icons/Clock.png" alt="clock icon">
+          <span style="margin-left: 20px;">Monday - Sunday <br> 6:00 AM - 6:00 PM</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="contact-form">
+      <h1>Send us message</h1>
+      <form>
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="E Mail" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea placeholder="Message" rows="6" required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

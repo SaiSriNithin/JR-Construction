@@ -1,0 +1,221 @@
+.header{
+   top: 20px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+.navbar {
+  top:0;
+  left: 0;
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;       
+  height: 120px;
+  padding: 0 20px;   
+  transition: background-color 0.3s ease;
+  background-color: transparent; 
+  z-index: 1000;        
+}
+
+.nav-tabs {
+  list-style: none;          
+  display: flex;             
+  margin: 0;                 
+  padding-right: 100px;                
+}
+
+.nav-tabs li {
+  margin-right: 30px;     
+}
+
+.nav-tabs a {
+  text-decoration: none;     
+  color: white;              
+  font-weight: 500;
+  /* font-size: 1vw; */
+  font-size: 25px;
+}
+
+.button {
+  background-color: #F7931E;   /* orange background */
+  color: white;                /* white text */
+  font-size: 20px;             /* adjust as needed */
+  font-weight: 500;            /* slightly bold */
+  padding: 8px 18px;           /* vertical and horizontal padding */
+  border: none;                /* no border */
+  border-radius: 15px;         /* pill shape */
+  cursor: pointer;             /* pointer on hover */
+  text-decoration: none;       /* remove underline if it's a link */
+  display: inline-block;       /* makes it behave like a button */
+}
+
+.button:hover {
+  background-color: #e67e00;   /* darker orange on hover */
+}
+
+.background-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 480px;
+  object-fit: fill; 
+  z-index: -1;      
+}
+
+.logo-text {
+  list-style: none;          
+  display: flex;             
+  flex-direction: column;    
+  margin: 0;                 
+  padding-left: 10px;       
+  color: white;       
+  font-size: 25px;       
+}
+
+.logo-text li, .nav-tabs a {
+  font-family:'Open Sans';
+}
+
+.logo-div{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+
+.main_txt{
+  position: absolute;
+  color: white;
+  top: 150px;
+  font-family: 'Inter';
+}
+
+.main_txt h1{
+  font-weight: 900;
+  font-size: 50px;
+  margin: 0;
+  padding-left: 300px;
+}
+
+.sub-heading{
+  margin-top: 10px;
+  padding-left: 670px;
+  font-size: 26px;
+}
+
+.sub-heading-2{
+  padding-left: 570px;
+  font-size: 20px;
+}
+.name_image{
+  height: 45px;
+  width: 45px;
+  margin: 0;
+  padding-bottom: 0;
+}
+
+.body-img{
+  width: 700px;
+  height: 500px;
+  margin-left: 200px;
+  padding-top:60px;
+}
+
+.services-button{
+  background-color: #F7931E;   /* orange background */
+  color: white;                /* white text */
+  font-size: 25px;             /* adjust as needed */
+  font-weight: 150;            /* slightly bold */
+  padding: 8px 18px;           /* vertical and horizontal padding */
+  border: none;                /* no border */
+  border-radius: 15px;         /* pill shape */
+  cursor: pointer;             /* pointer on hover */
+  text-decoration: none;       /* remove underline if it's a link */
+  display: inline-block;   
+  margin-left: 300px;
+  margin-top: 20px;
+  font-family: 'Open Sans';
+}
+
+.services-button:hover {
+  background-color: #e67e00;   /* darker orange on hover */
+}
+.info-txt {
+  color: black;                /* visible on white background */
+  font-family: 'Open Sans';
+  font-size: 25px;
+  text-align: center;
+  margin: 40px 0;              /* spacing above and below */
+}
+
+.info-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;     /* center items in a row */
+  gap: 400px;                  /* spacing between items */
+  padding-top: 480px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.first-page{
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+
+.first-page-txt{
+  margin-left: 100px;
+  margin-right: 100px;
+  font-family: 'Open Sans';
+  text-align: center;
+}
+
+.first-page-txt h2{
+  font-family: 'Inter';
+  font-size: 50px;
+  font-weight: 900;
+  color: #3A5F7D;
+}
+
+.first-page-description{
+  font-size: 32px;
+}
+
+.first-page-description2{
+  font-size: 20px;
+}
+
+.ourservices h1{
+  margin-left: 100px;
+  font-family: 'Inter';
+  font-size: 42px;
+  font-weight: 900;
+  color: #3A5F7D;
+}
+
+.ourservices p{
+  margin-left: 100px;
+  font-family: 'Open Sans';
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.Contactus h1{
+  margin-left: 100px;
+  font-family: 'Inter';
+  font-size: 42px;
+  font-weight: 900;
+  color: #3A5F7D;
+}
+
+.Contactus p{
+  margin-left: 100px;
+  font-family: 'Open Sans';
+  font-size: 25px;
+  font-weight: 500;
+}
